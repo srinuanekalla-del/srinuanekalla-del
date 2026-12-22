@@ -13,34 +13,34 @@
 ## 🧭 About Me
 
 ```yaml
-name: Srinivasula Reddy
-role: Python Backend Developer
-experience: 3 Months Backend Developer @ PITCS
-education: Computer Science Engineering
+Name: Srinivasula Reddy
+Role: Python Backend Developer
+Experience: 12 Months Backend Developer @ PITCS
+Education: Electronics and Communication Engineering
 primary_language: Python
 
-backend:
+Backend:
   - Django
   - Django REST Framework
   - FastAPI
   - REST APIs
 
-database:
+Database:
   - MySQL
   - SQLite
 
-tools:
+Tools:
   - Git & GitHub
   - VS Code
   - Postman
 
-interests:
+Interests:
   - Backend Development
   - System Design
   - Data Structures & Algorithms
   - Scalable Backend Applications
 
-currently_learning:
+Currently_learning:
   - Advanced Python
   - Backend System Design
   - Database Optimization
@@ -105,19 +105,8 @@ A backend platform for managing electric vehicle charging stations.
 
 🔗 [View Project](https://github.com/srinuanekalla-del/Electric-vehicle-charge-platform)
 
-### 3. 👤 User Identity & Access Management System
-**Python | Django | MySQL | Django REST Framework**
 
-A backend identity management system for managing users, roles, and permissions.
-
-- User registration and login.
-- Role-based access control (RBAC).
-- Password hashing.
-- User, role, and permission management.
-- Django ORM integration.
-- API testing using Postman.
-
-### 4. 🌐 Django Developer Portfolio
+### 3. 🌐 Django Developer Portfolio
 **Python | Django | HTML | CSS | JavaScript | MySQL**
 
 A personal portfolio website showcasing backend development skills and projects.
@@ -159,7 +148,7 @@ Practicing problem-solving and improving algorithmic skills.
 - Dynamic Programming
 - Sorting and Searching
 
-Platforms: LeetCode | HackerRank | GeeksforGeeks
+Platforms: LeetCode 
 
 ---
 
@@ -178,8 +167,8 @@ Platforms: LeetCode | HackerRank | GeeksforGeeks
 ## 📡 Let's Connect
 
 - GitHub: https://github.com/srinuanekalla-del
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/srinivasula-reddy-anekalla-805362381
+- Email: srinuanekalla@gmail.com
 
 ---
 
